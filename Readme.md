@@ -1,5 +1,5 @@
 María Teresa de la Fuente C.
-Ruta GitHub: https://github.com/mt-dafonte/verde-moda.git
+Ruta GitHub: https://github.com/mt-dafonte/verde-moda-bootstrap.git
 
 # verde-moda
 Sitio web VerdeModa
