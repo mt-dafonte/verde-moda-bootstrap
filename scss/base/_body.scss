@@ -1,0 +1,24 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins';
+@use "../../node_modules/bootstrap/scss/bootstrap" as bootstrap;
+
+
+.custom-container {
+  @include mixins.make-container();
+  background-color: map-get(bootstrap.$theme-colors, secondary ) ;
+}
+
+
+body {
+  background-image: url("../img/Flower-pattern.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.nav-logo {
+  font-family: $font-family-logo;
+}
+
+.h1-logo {
+  font-family: $font-family-logo;
+}

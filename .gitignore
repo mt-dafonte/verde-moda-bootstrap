@@ -1,0 +1,8 @@
+# Node.js
+node_modules/
+
+# Editor/IDE
+.vscode/
+
+# Dependencias empaquetadas
+package-lock.json

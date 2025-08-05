@@ -1,0 +1,19 @@
+@use '../abstracts/mixins' as *;
+@use '../abstracts/variables' as *;
+
+.img-card-fija {
+  height: 250px;
+  object-fit: cover;
+}
+
+.card-title {
+    color: $dark;
+}
+
+.card-text {
+    color: $dark;
+}
+
+.btn-primary {
+    color: $light;
+}

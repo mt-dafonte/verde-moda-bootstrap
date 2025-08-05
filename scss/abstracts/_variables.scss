@@ -1,0 +1,21 @@
+$grid-breakpoints: (
+  xs: 0,
+  sm: 576px,
+  md: 768px,
+  lg: 992px,
+  xl: 1200px,
+  xxl: 1400px
+);
+
+$primary: #618c40;
+$secondary: #cce29b;
+$success: #520c41;
+$info: #d56fa9;
+$warning: #042e40;
+$danger: rgb(150,147,147);
+$light: #f0f6f9;
+$dark: #1f0318;
+
+$font-family-base: "Montserrat", sans-serif;
+$font-family-logo: "Quintessential", serif;
+
